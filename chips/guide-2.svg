@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" width="860" height="490" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif"><title>APPS field guide</title>
+<rect x="1" y="1" width="858" height="488" rx="14" fill="#5596A8" fill-opacity="0.045" stroke="#5596A8" stroke-opacity="0.36" stroke-width="1.2"/>
+<g transform="translate(28.0,28.0)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/><ellipse cx="0" cy="-5.4" rx="2.3" ry="3.4" fill="#5596A8" fill-opacity="0.88"/><ellipse cx="5.4" cy="0" rx="3.4" ry="2.3" fill="#5596A8" fill-opacity="0.88"/><ellipse cx="0" cy="5.4" rx="2.3" ry="3.4" fill="#5596A8" fill-opacity="0.88"/><ellipse cx="-5.4" cy="0" rx="3.4" ry="2.3" fill="#5596A8" fill-opacity="0.88"/><circle cx="3.8" cy="-3.8" r="1.2" fill="#386D7D" fill-opacity="0.7"/><circle cx="3.8" cy="3.8" r="1.2" fill="#386D7D" fill-opacity="0.7"/><circle cx="-3.8" cy="3.8" r="1.2" fill="#386D7D" fill-opacity="0.7"/><circle cx="-3.8" cy="-3.8" r="1.2" fill="#386D7D" fill-opacity="0.7"/></g><circle r="2.2" fill="#386D7D"/></g>
+<text x="46" y="32" font-size="11" font-weight="700" letter-spacing="2" fill="#7D8590">APPS</text>
+<g>
+  <rect x="28" y="62" width="32" height="32" rx="9" fill="#8286D4" fill-opacity="0.12" stroke="#8286D4" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 70) scale(1.0)"><polygon points="2.8,2.8 13.2,2.8 8.0,8.0 13.2,13.2 2.8,13.2" fill="#8286D4" fill-opacity="0.22" stroke="#8286D4" stroke-width="1.4" stroke-linejoin="round"/><line x1="2.8" y1="13.2" x2="8.0" y2="8.0" stroke="#8286D4" stroke-width="1.3"/></g>
+  <text x="74" y="74" font-size="13.5" font-weight="700" fill="#8286D4">Kotlin Compose</text>
+  <text x="74" y="91" font-size="12.5" fill="#7D8590">Native Android packaging and UI shells paired with offline data bundles and embedded pronunciation</text>
+  <text x="74" y="108" font-size="12.5" fill="#7D8590">audio.</text>
+  <line x1="74" y1="127" x2="824" y2="127" stroke="#5596A8" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="137" width="32" height="32" rx="9" fill="#5596A8" fill-opacity="0.12" stroke="#5596A8" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 145) scale(1.0)"><circle cx="8" cy="8" r="1.6" fill="#5596A8"/><ellipse cx="8" cy="8" rx="6.0" ry="2.4" fill="none" stroke="#5596A8" stroke-width="1.2"/><ellipse cx="8" cy="8" rx="6.0" ry="2.4" transform="rotate(60 8 8)" fill="none" stroke="#5596A8" stroke-width="1.2"/><ellipse cx="8" cy="8" rx="6.0" ry="2.4" transform="rotate(120 8 8)" fill="none" stroke="#5596A8" stroke-width="1.2"/></g>
+  <text x="74" y="149" font-size="13.5" font-weight="700" fill="#5596A8">React</text>
+  <text x="74" y="166" font-size="12.5" fill="#7D8590">Component-driven interfaces with calm tactile motion, dual-theme glassmorphism, and local state</text>
+  <text x="74" y="183" font-size="12.5" fill="#7D8590">resilience.</text>
+  <line x1="74" y1="202" x2="824" y2="202" stroke="#5596A8" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="212" width="32" height="32" rx="9" fill="#8286D4" fill-opacity="0.12" stroke="#8286D4" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 220) scale(1.0)"><rect x="2.2" y="2.2" width="11.6" height="11.6" rx="2.2" fill="#8286D4" fill-opacity="0.16" stroke="#8286D4" stroke-width="1.4"/><text x="8" y="11.2" text-anchor="middle" font-size="7.6" font-weight="700" fill="#8286D4">TS</text></g>
+  <text x="74" y="224" font-size="13.5" font-weight="700" fill="#8286D4">TypeScript</text>
+  <text x="74" y="241" font-size="12.5" fill="#7D8590">Typed frontend logic for habit tracking, snapshot recovery, and deterministic browser simulations.</text>
+  <line x1="74" y1="260" x2="824" y2="260" stroke="#5596A8" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="270" width="32" height="32" rx="9" fill="#D95D39" fill-opacity="0.12" stroke="#D95D39" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 278) scale(1.0)"><polyline points="2.4,5.4 6.2,9.2 10.0,5.4" fill="none" stroke="#D95D39" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="6.0,10.6 9.8,6.8 13.6,10.6" fill="none" stroke="#D95D39" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="74" y="282" font-size="13.5" font-weight="700" fill="#D95D39">Capacitor</text>
+  <text x="74" y="299" font-size="12.5" fill="#7D8590">Bridging modern offline-first web apps into signed Android APKs while sharing one clean codebase.</text>
+  <line x1="74" y1="318" x2="824" y2="318" stroke="#5596A8" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="328" width="32" height="32" rx="9" fill="#6B945E" fill-opacity="0.12" stroke="#6B945E" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 336) scale(1.0)"><rect x="4.2" y="1.8" width="7.6" height="12.4" rx="1.8" fill="none" stroke="#6B945E" stroke-width="1.4"/><line x1="6.8" y1="12.0" x2="9.2" y2="12.0" stroke="#6B945E" stroke-width="1.4" stroke-linecap="round"/><path d="M6.3 6.6 L7.8 5.2 L9.7 6.6" fill="none" stroke="#6B945E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="74" y="340" font-size="13.5" font-weight="700" fill="#6B945E">PWA</text>
+  <text x="74" y="357" font-size="12.5" fill="#7D8590">Single-file and Progressive Web Apps that open instantly, work offline, and keep 100% of user data on</text>
+  <text x="74" y="374" font-size="12.5" fill="#7D8590">device.</text>
+  <line x1="74" y1="393" x2="824" y2="393" stroke="#5596A8" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="403" width="32" height="32" rx="9" fill="#C48435" fill-opacity="0.12" stroke="#C48435" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 411) scale(1.0)"><polygon points="8,1.8 13.3,4.9 13.3,11.1 8,14.2 2.7,11.1 2.7,4.9" fill="none" stroke="#C48435" stroke-width="1.45" stroke-linejoin="round"/><path d="M6.0 10.4 V5.6 L10.0 10.4 V5.6" fill="none" stroke="#C48435" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="74" y="415" font-size="13.5" font-weight="700" fill="#C48435">Node.js</text>
+  <text x="74" y="432" font-size="12.5" fill="#7D8590">Zero-bloat runtime companions, build utilities, and automated test scripts with Node&#x27;s native test</text>
+  <text x="74" y="449" font-size="12.5" fill="#7D8590">runner.</text>
+</g>
+</svg>

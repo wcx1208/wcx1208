@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 138" width="436" height="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" role="img" aria-label="cet6-words">
+  <title>cet6-words</title>
+  <rect x="1" y="1" width="434" height="136" rx="14" fill="#141A23" stroke="#283140" stroke-width="1.2"/>
+  <rect x="1" y="14" width="3.5" height="28" rx="1.8" fill="#5596A8" fill-opacity="0.88"/>
+  <rect x="22" y="18" width="28" height="28" rx="8" fill="#5596A8" fill-opacity="0.16"/>
+  <g transform="translate(27, 23)"><path d="M3.2 4.2 C5.6 3.4 7.6 3.8 9.0 4.8 C10.4 3.8 12.4 3.4 14.8 4.2 V14.0 C12.4 13.2 10.4 13.6 9.0 14.6 C7.6 13.6 5.6 13.2 3.2 14.0 Z" fill="none" stroke="#5596A8" stroke-width="1.5" stroke-linejoin="round"/><line x1="9" y1="4.8" x2="9" y2="14.6" stroke="#5596A8" stroke-width="1.4"/></g>
+  <text x="58" y="36.5" font-size="15" font-weight="700" fill="#E6EDF3">cet6-words</text>
+  <rect x="308" y="22" width="106" height="20" rx="10" fill="#5596A8" fill-opacity="0.16" stroke="#5596A8" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="361.0" y="35.3" text-anchor="middle" font-size="10" font-weight="600" fill="#5596A8">Web + Android APK</text>
+  <text x="22" y="69" font-size="12.2" fill="#9BA5B4">Pure offline CET-6 vocabulary trainer with true FSRS-6,</text>
+  <text x="22" y="87" font-size="12.2" fill="#9BA5B4">6,081 bilingual examples &amp; native audio in one unified base.</text>
+  <rect x="22" y="103" width="72" height="20" rx="10" fill="#1D2532" stroke="#303A4B" stroke-width="1"/><text x="58.0" y="116.5" text-anchor="middle" font-size="10.2" font-weight="500" fill="#B6C0CE">JavaScript</text><rect x="101" y="103" width="91" height="20" rx="10" fill="#1D2532" stroke="#303A4B" stroke-width="1"/><text x="146.5" y="116.5" text-anchor="middle" font-size="10.2" font-weight="500" fill="#B6C0CE">Kotlin Compose</text><rect x="199" y="103" width="54" height="20" rx="10" fill="#1D2532" stroke="#303A4B" stroke-width="1"/><text x="226.0" y="116.5" text-anchor="middle" font-size="10.2" font-weight="500" fill="#B6C0CE">FSRS-6</text>
+  <text x="414" y="117" text-anchor="end" font-size="13" fill="#8B949E">&#8599;</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 524" width="860" height="524" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif"><title>AGENTS field guide</title>
+<rect x="1" y="1" width="858" height="522" rx="14" fill="#6B945E" fill-opacity="0.045" stroke="#6B945E" stroke-opacity="0.36" stroke-width="1.2"/>
+<g transform="translate(28.0,28.0)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/><ellipse cx="0" cy="-5.4" rx="2.3" ry="3.4" fill="#6B945E" fill-opacity="0.88"/><ellipse cx="5.4" cy="0" rx="3.4" ry="2.3" fill="#6B945E" fill-opacity="0.88"/><ellipse cx="0" cy="5.4" rx="2.3" ry="3.4" fill="#6B945E" fill-opacity="0.88"/><ellipse cx="-5.4" cy="0" rx="3.4" ry="2.3" fill="#6B945E" fill-opacity="0.88"/><circle cx="3.8" cy="-3.8" r="1.2" fill="#527B48" fill-opacity="0.7"/><circle cx="3.8" cy="3.8" r="1.2" fill="#527B48" fill-opacity="0.7"/><circle cx="-3.8" cy="3.8" r="1.2" fill="#527B48" fill-opacity="0.7"/><circle cx="-3.8" cy="-3.8" r="1.2" fill="#527B48" fill-opacity="0.7"/></g><circle r="2.2" fill="#527B48"/></g>
+<text x="46" y="32" font-size="11" font-weight="700" letter-spacing="2" fill="#7D8590">AGENTS</text>
+<g>
+  <rect x="28" y="62" width="32" height="32" rx="9" fill="#D95D39" fill-opacity="0.12" stroke="#D95D39" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 70) scale(1.0)"><path d="M3 11.5 L7.5 7 A2.2 2.2 0 0 1 10.6 10.1 L6.1 14.6" fill="none" stroke="#D95D39" stroke-width="1.6" stroke-linecap="round"/><path d="M5.4 9.1 L9.9 4.6 A2.2 2.2 0 0 1 13 7.7 L8.5 12.2" fill="none" stroke="#D95D39" stroke-width="1.6" stroke-linecap="round"/><circle cx="12.5" cy="12.5" r="1.4" fill="#D95D39"/></g>
+  <text x="74" y="74" font-size="13.5" font-weight="700" fill="#D95D39">MCP</text>
+  <text x="74" y="91" font-size="12.5" fill="#7D8590">Model Context Protocol servers and tool interfaces that let AI agents inspect files, run checks, and</text>
+  <text x="74" y="108" font-size="12.5" fill="#7D8590">collaborate deterministically.</text>
+  <line x1="74" y1="127" x2="824" y2="127" stroke="#6B945E" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="137" width="32" height="32" rx="9" fill="#E07A52" fill-opacity="0.12" stroke="#E07A52" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 145) scale(1.0)"><polygon points="8,1.8 13.4,4.9 13.4,11.1 8,14.2 2.6,11.1 2.6,4.9" fill="#E07A52" fill-opacity="0.18" stroke="#E07A52" stroke-width="1.4" stroke-linejoin="round"/><circle cx="8" cy="8" r="2.1" fill="#E07A52"/></g>
+  <text x="74" y="149" font-size="13.5" font-weight="700" fill="#E07A52">Agent Skills</text>
+  <text x="74" y="166" font-size="12.5" fill="#7D8590">Modular reusable SOPs, verification rules, and workflow playbooks packaged for multi-model coding</text>
+  <text x="74" y="183" font-size="12.5" fill="#7D8590">assistants.</text>
+  <line x1="74" y1="202" x2="824" y2="202" stroke="#6B945E" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="212" width="32" height="32" rx="9" fill="#8286D4" fill-opacity="0.12" stroke="#8286D4" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 220) scale(1.0)"><circle cx="8" cy="8.2" r="2.2" fill="#8286D4"/><ellipse cx="8" cy="8.2" rx="6.2" ry="2.7" transform="rotate(-28 8 8.2)" fill="none" stroke="#8286D4" stroke-width="1.4"/><circle cx="12.8" cy="4.4" r="1.3" fill="#8286D4"/></g>
+  <text x="74" y="224" font-size="13.5" font-weight="700" fill="#8286D4">Antigravity</text>
+  <text x="74" y="241" font-size="12.5" fill="#7D8590">Desktop patch helpers, pluggable renderer adapters, and resilient monitoring built for Antigravity</text>
+  <text x="74" y="258" font-size="12.5" fill="#7D8590">Desktop on Windows.</text>
+  <line x1="74" y1="277" x2="824" y2="277" stroke="#6B945E" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="287" width="32" height="32" rx="9" fill="#6B945E" fill-opacity="0.12" stroke="#6B945E" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 295) scale(1.0)"><line x1="8" y1="3.6" x2="3.6" y2="11.8" stroke="#6B945E" stroke-width="1.3" stroke-opacity="0.7"/><line x1="8" y1="3.6" x2="12.4" y2="11.8" stroke="#6B945E" stroke-width="1.3" stroke-opacity="0.7"/><line x1="3.6" y1="11.8" x2="12.4" y2="11.8" stroke="#6B945E" stroke-width="1.3" stroke-opacity="0.7"/><circle cx="8" cy="3.6" r="2.1" fill="#6B945E"/><circle cx="3.6" cy="11.8" r="2.1" fill="#6B945E"/><circle cx="12.4" cy="11.8" r="2.1" fill="#6B945E"/></g>
+  <text x="74" y="299" font-size="13.5" font-weight="700" fill="#6B945E">Multi-Agent</text>
+  <text x="74" y="316" font-size="12.5" fill="#7D8590">Structured coordinator-worker-verifier swarms that split architecture, implementation, documentation,</text>
+  <text x="74" y="333" font-size="12.5" fill="#7D8590">and security gates.</text>
+  <line x1="74" y1="352" x2="824" y2="352" stroke="#6B945E" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="362" width="32" height="32" rx="9" fill="#5596A8" fill-opacity="0.12" stroke="#5596A8" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 370) scale(1.0)"><rect x="1.8" y="2.8" width="12.4" height="10.4" rx="2.4" fill="none" stroke="#5596A8" stroke-width="1.4"/><polyline points="4.6,6.2 7.2,8.2 4.6,10.2" fill="none" stroke="#5596A8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><line x1="8.6" y1="10.2" x2="11.6" y2="10.2" stroke="#5596A8" stroke-width="1.5" stroke-linecap="round"/></g>
+  <text x="74" y="374" font-size="13.5" font-weight="700" fill="#5596A8">CLI Tooling</text>
+  <text x="74" y="391" font-size="12.5" fill="#7D8590">Cross-platform command-line utilities with explicit exit codes, JSON diagnostics, transactional</text>
+  <text x="74" y="408" font-size="12.5" fill="#7D8590">backups, and offline tests.</text>
+  <line x1="74" y1="427" x2="824" y2="427" stroke="#6B945E" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="437" width="32" height="32" rx="9" fill="#C48435" fill-opacity="0.12" stroke="#C48435" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 445) scale(1.0)"><path d="M12.6 6.4 A4.9 4.9 0 0 0 4.1 5.2" fill="none" stroke="#C48435" stroke-width="1.5" stroke-linecap="round"/><polyline points="11.1,6.5 13.0,6.8 13.2,4.8" fill="none" stroke="#C48435" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.4 9.6 A4.9 4.9 0 0 0 11.9 10.8" fill="none" stroke="#C48435" stroke-width="1.5" stroke-linecap="round"/><polyline points="4.9,9.5 3.0,9.2 2.8,11.2" fill="none" stroke="#C48435" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="74" y="449" font-size="13.5" font-weight="700" fill="#C48435">Automation</text>
+  <text x="74" y="466" font-size="12.5" fill="#7D8590">Repeatable release pipelines, asset generators, and headless visual verification scripts with zero</text>
+  <text x="74" y="483" font-size="12.5" fill="#7D8590">manual toil.</text>
+</g>
+</svg>

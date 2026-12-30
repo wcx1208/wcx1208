@@ -1,30 +1,103 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="wcx1208: Offline-first apps and code-driven visuals" width="100%" />
-</p>
+<!-- ============ Day / Night Illustrated Hero ============ -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-night.svg" />
+    <img src="./assets/hero-day.svg" width="900" alt="wcx1208 — Offline-first apps, rigorous tooling and code-driven visualization" />
+  </picture>
+</div>
 
-<p align="center">
-  <a href="https://github.com/wcx1208?tab=repositories">Repositories</a>
+<!-- ============ Handcrafted Tech Wall ============ -->
+<div align="center">
+
+<img src="./chips/label-0.svg" alt="AGENTS" /> <img src="./chips/mcp.svg" alt="MCP" /> <img src="./chips/agent-skills.svg" alt="Agent Skills" /> <img src="./chips/antigravity.svg" alt="Antigravity" /> <img src="./chips/multi-agent.svg" alt="Multi-Agent" /> <img src="./chips/cli-tooling.svg" alt="CLI Tooling" /> <img src="./chips/automation.svg" alt="Automation" />
+<br/>
+<img src="./chips/label-1.svg" alt="RESEARCH" /> <img src="./chips/python.svg" alt="Python" /> <img src="./chips/latex.svg" alt="LaTeX" /> <img src="./chips/matplotlib.svg" alt="Matplotlib" /> <img src="./chips/scientific-writing.svg" alt="Scientific Writing" /> <img src="./chips/result-audit.svg" alt="Result Audit" /> <img src="./chips/local-ocr.svg" alt="Local OCR" />
+<br/>
+<img src="./chips/label-2.svg" alt="APPS" /> <img src="./chips/kotlin-compose.svg" alt="Kotlin Compose" /> <img src="./chips/react.svg" alt="React" /> <img src="./chips/typescript.svg" alt="TypeScript" /> <img src="./chips/capacitor.svg" alt="Capacitor" /> <img src="./chips/pwa.svg" alt="PWA" /> <img src="./chips/nodejs.svg" alt="Node.js" />
+<br/>
+<img src="./chips/label-3.svg" alt="VISUAL &amp; HW" /> <img src="./chips/threejs.svg" alt="Three.js" /> <img src="./chips/blender-cycles.svg" alt="Blender Cycles" /> <img src="./chips/p5js.svg" alt="p5.js" /> <img src="./chips/web-audio.svg" alt="Web Audio" /> <img src="./chips/stm32.svg" alt="STM32" /> <img src="./chips/raspberry-pi.svg" alt="Raspberry Pi" />
+
+<br/>
+
+<details>
+<summary><b>Field guide</b> — open to read what every chip is used for</summary>
+<br/>
+<div align="center">
+<img src="./chips/guide-0.svg" alt="AGENTS field guide" /><br/>
+<img src="./chips/guide-1.svg" alt="RESEARCH field guide" /><br/>
+<img src="./chips/guide-2.svg" alt="APPS field guide" /><br/>
+<img src="./chips/guide-3.svg" alt="VISUAL &amp; HW field guide" />
+</div>
+</details>
+
+</div>
+
+<br/>
+
+<!-- ============ Selected Open-Source Projects (2x3 Dual-Theme Grid) ============ -->
+<div align="center">
+
+<a href="https://github.com/wcx1208/antigravity-gpt-kit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/antigravity-gpt-kit-night.svg" />
+    <img src="./assets/cards/antigravity-gpt-kit-day.svg" width="430" alt="antigravity-gpt-kit" />
+  </picture>
+</a>
+<a href="https://github.com/wcx1208/academic-writing-kit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/academic-writing-kit-night.svg" />
+    <img src="./assets/cards/academic-writing-kit-day.svg" width="430" alt="academic-writing-kit" />
+  </picture>
+</a>
+<br/>
+<a href="https://github.com/wcx1208/cet6-words">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cet6-words-night.svg" />
+    <img src="./assets/cards/cet6-words-day.svg" width="430" alt="cet6-words" />
+  </picture>
+</a>
+<a href="https://github.com/wcx1208/small-achievement">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/small-achievement-night.svg" />
+    <img src="./assets/cards/small-achievement-day.svg" width="430" alt="small-achievement" />
+  </picture>
+</a>
+<br/>
+<a href="https://github.com/wcx1208/stardust-ruler-beidou-doppler">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stardust-ruler-beidou-doppler-night.svg" />
+    <img src="./assets/cards/stardust-ruler-beidou-doppler-day.svg" width="430" alt="stardust-ruler-beidou-doppler" />
+  </picture>
+</a>
+<a href="https://github.com/wcx1208/pelican-test">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/pelican-test-night.svg" />
+    <img src="./assets/cards/pelican-test-day.svg" width="430" alt="pelican-test" />
+  </picture>
+</a>
+
+<br/>
+
+<sub>
+  <a href="https://wcx1208.github.io/cet6-words/">CET-6 Words Web</a>
   &middot;
-  <a href="https://wcx1208.github.io/cet6-words/">CET-6 Words (Web)</a>
+  <a href="https://wcx1208.github.io/small-achievement/">Small Achievement PWA</a>
   &middot;
-  <a href="https://wcx1208.github.io/small-achievement/">Small Achievement (PWA)</a>
-</p>
+  <a href="https://github.com/wcx1208?tab=repositories">All Repositories</a>
+</sub>
 
-I build apps that work offline and animations driven by code. My projects range from vocabulary and habit tracking tools to a 4K visualization of the Doppler effect in satellite navigation.
+</div>
 
-做能离线使用的小工具，也用代码做科学可视化和程序动画。
+<br/>
 
-## Featured Projects
+<!-- ============ Day / Night Illustrated Footer ============ -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-night.svg" />
+    <img src="./assets/footer-day.svg" width="900" alt="wcx1208 illustrated footer" />
+  </picture>
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[cet6-words](https://github.com/wcx1208/cet6-words)** | Offline CET-6 vocabulary practice with FSRS-6, example sentences with Chinese translations, and native audio on Android. [Latest APK](https://github.com/wcx1208/cet6-words/releases/latest) | `JavaScript` `Kotlin Compose` |
-| **[small-achievement](https://github.com/wcx1208/small-achievement)** | A local-first habit tracker and mood journal with a wall-clock Pomodoro timer and snapshot protection. [Latest APK](https://github.com/wcx1208/small-achievement/releases/latest) | `TypeScript` `React` `Capacitor` |
-| **[stardust-ruler-beidou-doppler](https://github.com/wcx1208/stardust-ruler-beidou-doppler)** | A 4K60 short film on the Doppler effect in BeiDou-3, combining browser simulations with ray-traced scenes. | `Python` `Three.js` `Blender Cycles` |
-| **[pelican-test](https://github.com/wcx1208/pelican-test)** | A pelican rides a bicycle through 20 visual styles, with parametric rigging and synthesized audio. | `p5.js` `Web Audio` |
+  <br/>
 
-## Engineering Focus
-
-**Offline-first apps:** Single-file web apps and Android builds that keep user data on-device.
-
-**Scientific and procedural visuals:** Frame-accurate browser rendering, scriptable Blender scenes, and animation rigs driven by geometry.
+  <img src="https://komarev.com/ghpvc/?username=wcx1208&amp;label=Profile%20views&amp;color=E07A52&amp;style=flat-square" alt="Profile views" />
+</div>

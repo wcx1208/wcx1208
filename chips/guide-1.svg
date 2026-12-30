@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 507" width="860" height="507" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif"><title>RESEARCH field guide</title>
+<rect x="1" y="1" width="858" height="505" rx="14" fill="#D95D39" fill-opacity="0.045" stroke="#D95D39" stroke-opacity="0.36" stroke-width="1.2"/>
+<g transform="translate(28.0,28.0)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/><ellipse cx="0" cy="-5.4" rx="2.3" ry="3.4" fill="#D95D39" fill-opacity="0.88"/><ellipse cx="5.4" cy="0" rx="3.4" ry="2.3" fill="#D95D39" fill-opacity="0.88"/><ellipse cx="0" cy="5.4" rx="2.3" ry="3.4" fill="#D95D39" fill-opacity="0.88"/><ellipse cx="-5.4" cy="0" rx="3.4" ry="2.3" fill="#D95D39" fill-opacity="0.88"/><circle cx="3.8" cy="-3.8" r="1.2" fill="#BA4A29" fill-opacity="0.7"/><circle cx="3.8" cy="3.8" r="1.2" fill="#BA4A29" fill-opacity="0.7"/><circle cx="-3.8" cy="3.8" r="1.2" fill="#BA4A29" fill-opacity="0.7"/><circle cx="-3.8" cy="-3.8" r="1.2" fill="#BA4A29" fill-opacity="0.7"/></g><circle r="2.2" fill="#BA4A29"/></g>
+<text x="46" y="32" font-size="11" font-weight="700" letter-spacing="2" fill="#7D8590">RESEARCH</text>
+<g>
+  <rect x="28" y="62" width="32" height="32" rx="9" fill="#5596A8" fill-opacity="0.12" stroke="#5596A8" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 70) scale(1.0)"><path d="M8 2.2 C5.3 2.2 5.4 3.4 5.4 3.4 L5.4 5.6 L8.2 5.6 L8.2 6.3 L4.1 6.3 C4.1 6.3 2.2 6.1 2.2 8.8 C2.2 11.5 3.8 11.3 3.8 11.3 L4.9 11.3 L4.9 9.7 C4.9 9.7 4.8 8.0 6.5 8.0 L9.5 8.0 C9.5 8.0 10.9 8.0 10.9 6.6 L10.9 3.6 C10.9 3.6 11.1 2.2 8 2.2 Z" fill="#5596A8" fill-opacity="0.88"/><path d="M8 13.8 C10.7 13.8 10.6 12.6 10.6 12.6 L10.6 10.4 L7.8 10.4 L7.8 9.7 L11.9 9.7 C11.9 9.7 13.8 9.9 13.8 7.2 C13.8 4.5 12.2 4.7 12.2 4.7 L11.1 4.7 L11.1 6.3 C11.1 6.3 11.2 8.0 9.5 8.0 L6.5 8.0 C6.5 8.0 5.1 8.0 5.1 9.4 L5.1 12.4 C5.1 12.4 4.9 13.8 8 13.8 Z" fill="#5596A8" fill-opacity="0.52"/><circle cx="6.7" cy="4.0" r="0.7" fill="#ffffff"/><circle cx="9.3" cy="12.0" r="0.7" fill="#ffffff"/></g>
+  <text x="74" y="74" font-size="13.5" font-weight="700" fill="#5596A8">Python</text>
+  <text x="74" y="91" font-size="12.5" fill="#7D8590">Primary language for research pipelines, data verification, Blender automation, and portable CLI kits.</text>
+  <line x1="74" y1="110" x2="824" y2="110" stroke="#D95D39" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="120" width="32" height="32" rx="9" fill="#8286D4" fill-opacity="0.12" stroke="#8286D4" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 128) scale(1.0)"><path d="M12.2 3.2 H4.4 L8.6 8 L4.4 12.8 H12.2" fill="none" stroke="#8286D4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="74" y="132" font-size="13.5" font-weight="700" fill="#8286D4">LaTeX</text>
+  <text x="74" y="149" font-size="12.5" fill="#7D8590">Structured mathematical notation, equation layout, and clean manuscript compilation alongside Word/PDF</text>
+  <text x="74" y="166" font-size="12.5" fill="#7D8590">exports.</text>
+  <line x1="74" y1="185" x2="824" y2="185" stroke="#D95D39" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="195" width="32" height="32" rx="9" fill="#D95D39" fill-opacity="0.12" stroke="#D95D39" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 203) scale(1.0)"><line x1="2.6" y1="13.2" x2="13.6" y2="13.2" stroke="#D95D39" stroke-width="1.4" stroke-linecap="round"/><line x1="2.6" y1="2.8" x2="2.6" y2="13.2" stroke="#D95D39" stroke-width="1.4" stroke-linecap="round"/><path d="M4.2 10.6 Q6.4 4.6 8.4 7.8 T13.0 4.2" fill="none" stroke="#D95D39" stroke-width="1.6" stroke-linecap="round"/><circle cx="8.4" cy="7.8" r="1.2" fill="#D95D39"/><circle cx="13.0" cy="4.2" r="1.2" fill="#D95D39"/></g>
+  <text x="74" y="207" font-size="13.5" font-weight="700" fill="#D95D39">Matplotlib</text>
+  <text x="74" y="224" font-size="12.5" fill="#7D8590">Publication-grade scientific figures with disciplined typography, colorblind-safe palettes, and vector</text>
+  <text x="74" y="241" font-size="12.5" fill="#7D8590">export.</text>
+  <line x1="74" y1="260" x2="824" y2="260" stroke="#D95D39" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="270" width="32" height="32" rx="9" fill="#6B945E" fill-opacity="0.12" stroke="#6B945E" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 278) scale(1.0)"><path d="M3.6 2.4 H9.8 L12.6 5.2 V13.6 H3.6 Z" fill="none" stroke="#6B945E" stroke-width="1.4" stroke-linejoin="round"/><polyline points="9.6,2.4 9.6,5.4 12.6,5.4" fill="none" stroke="#6B945E" stroke-width="1.3" stroke-linejoin="round"/><line x1="5.6" y1="8.0" x2="10.4" y2="8.0" stroke="#6B945E" stroke-width="1.3" stroke-linecap="round"/><line x1="5.6" y1="10.6" x2="9.4" y2="10.6" stroke="#6B945E" stroke-width="1.3" stroke-linecap="round"/></g>
+  <text x="74" y="282" font-size="13.5" font-weight="700" fill="#6B945E">Scientific Writing</text>
+  <text x="74" y="299" font-size="12.5" fill="#7D8590">Evidence-backed drafting workflows, anti-AI prose linting, metadata scrubbing, and structured</text>
+  <text x="74" y="316" font-size="12.5" fill="#7D8590">manuscript reviews.</text>
+  <line x1="74" y1="335" x2="824" y2="335" stroke="#D95D39" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="345" width="32" height="32" rx="9" fill="#C48435" fill-opacity="0.12" stroke="#C48435" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 353) scale(1.0)"><path d="M8 2.0 L13.0 4.0 V7.8 C13.0 11.1 10.8 13.1 8 14.2 C5.2 13.1 3.0 11.1 3.0 7.8 V4.0 Z" fill="#C48435" fill-opacity="0.14" stroke="#C48435" stroke-width="1.4" stroke-linejoin="round"/><polyline points="5.6,8.2 7.3,9.9 10.6,6.4" fill="none" stroke="#C48435" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="74" y="357" font-size="13.5" font-weight="700" fill="#C48435">Result Audit</text>
+  <text x="74" y="374" font-size="12.5" fill="#7D8590">Cross-file quantitative reconciliation binding every table value and manuscript number to verified</text>
+  <text x="74" y="391" font-size="12.5" fill="#7D8590">calculation outputs.</text>
+  <line x1="74" y1="410" x2="824" y2="410" stroke="#D95D39" stroke-opacity="0.16" stroke-width="1"/>
+</g>
+<g>
+  <rect x="28" y="420" width="32" height="32" rx="9" fill="#E07A52" fill-opacity="0.12" stroke="#E07A52" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(36, 428) scale(1.0)"><path d="M2.6 5.6 V3.4 C2.6 2.9 3.0 2.6 3.5 2.6 H5.6 M10.4 2.6 H12.5 C13.0 2.6 13.4 2.9 13.4 3.4 V5.6 M13.4 10.4 V12.5 C13.4 13.0 13.0 13.4 12.5 13.4 H10.4 M5.6 13.4 H3.5 C3.0 13.4 2.6 13.0 2.6 12.5 V10.4" fill="none" stroke="#E07A52" stroke-width="1.4" stroke-linecap="round"/><line x1="4.6" y1="8" x2="11.4" y2="8" stroke="#E07A52" stroke-width="1.6" stroke-linecap="round"/></g>
+  <text x="74" y="432" font-size="13.5" font-weight="700" fill="#E07A52">Local OCR</text>
+  <text x="74" y="449" font-size="12.5" fill="#7D8590">Offline bilingual literature indexing, full-text search, and OCR pipelines over local PDF libraries</text>
+  <text x="74" y="466" font-size="12.5" fill="#7D8590">without cloud lock-in.</text>
+</g>
+</svg>

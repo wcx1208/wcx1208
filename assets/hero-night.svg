@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">wcx1208</title>
+  <desc id="hero-desc">Offline-first apps, rigorous tooling, and code-driven visualization.</desc>
+  <defs>
+    <radialGradient id="soft-wash" cx="50%" cy="54%" r="54%">
+      <stop offset="0%" stop-color="#1A2233" stop-opacity="0.95"/>
+      <stop offset="72%" stop-color="#0D1117" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="left-aura" cx="16%" cy="62%" r="24%">
+      <stop offset="0%" stop-color="#E37B5B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="right-aura" cx="84%" cy="60%" r="24%">
+      <stop offset="0%" stop-color="#5B8EC9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizon-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#252C38" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#252C38" stop-opacity="0.65"/>
+      <stop offset="84%" stop-color="#252C38" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6E9ED2" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#6E9ED2" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#E88464" stop-opacity="0.62"/>
+      <stop offset="80%" stop-color="#6E9ED2" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#E88464" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Seamless canvas matching GitHub page background -->
+  <rect x="0" y="0" width="900" height="264" fill="#0D1117"/>
+  <rect x="0" y="0" width="900" height="264" fill="url(#soft-wash)"/>
+  <rect x="0" y="0" width="900" height="264" fill="url(#left-aura)"/>
+  <rect x="0" y="0" width="900" height="264" fill="url(#right-aura)"/>
+  
+    <!-- Crescent moon & quiet evening stars -->
+    <g transform="translate(808, 46)">
+      <circle cx="0" cy="0" r="24" fill="#F2C879" fill-opacity="0.09"/>
+      <path d="M 4 -12 A 13 13 0 1 0 11 9 A 10 10 0 1 1 4 -12 Z" fill="#F3CE85" fill-opacity="0.92"/>
+      <circle cx="-28" cy="-8" r="1.4" fill="#CBD5E1" fill-opacity="0.72">
+        <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="26" cy="14" r="1.2" fill="#F3CE85" fill-opacity="0.78">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="5.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-48" cy="18" r="1.0" fill="#93C5FD" fill-opacity="0.62"/>
+      <circle cx="-690" cy="6" r="1.3" fill="#CBD5E1" fill-opacity="0.65">
+        <animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-742" cy="-12" r="1.1" fill="#F3CE85" fill-opacity="0.7"/>
+    </g>
+
+  <!-- Subtle drafting horizon and gentle Doppler harmonic ribbon -->
+  <path d="M 48 238 Q 450 229 852 238" fill="none" stroke="url(#horizon-grad)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 278 235 C 314 221, 344 247, 382 234 C 420 221, 456 247, 500 234 C 546 221, 588 245, 628 235"
+        fill="none" stroke="url(#wave-grad)" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 4"/>
+
+  <!-- LEFT ORIGINAL ILLUSTRATION: Celestial Astrolabe & Botanical Sprigs -->
+  <g transform="translate(148, 152)">
+    <!-- Soft inclined orbital arcs -->
+    <circle cx="0" cy="-14" r="64" fill="none" stroke="#7FA8D4" stroke-width="1.05" stroke-opacity="0.28" stroke-dasharray="3 5"/>
+    <ellipse cx="0" cy="-14" rx="76" ry="26" transform="rotate(-22 0 -14)" fill="none" stroke="#E37B5B" stroke-width="1.25" stroke-opacity="0.46"/>
+    <ellipse cx="0" cy="-14" rx="68" ry="22" transform="rotate(28 0 -14)" fill="none" stroke="#7FA8D4" stroke-width="1.05" stroke-opacity="0.38"/>
+
+    <!-- Botanical stems growing upward through the compass -->
+    <path d="M -8 86 Q -14 36 -4 -14" fill="none" stroke="#7CA872" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M -46 86 Q -52 54 -44 24" fill="none" stroke="#7CA872" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 38 86 Q 42 58 34 32" fill="none" stroke="#7CA872" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.82"/>
+
+    <!-- Delicate leaves -->
+    <path d="M -11 52 C -28 45 -31 32 -16 33 C -12 39 -11 46 -11 52 Z" fill="#7CA872" fill-opacity="0.65"/>
+    <path d="M -8 34 C 10 24 14 14 -1 16 C -6 22 -8 28 -8 34 Z" fill="#7CA872" fill-opacity="0.58"/>
+    <path d="M -47 64 C -60 59 -62 49 -50 51 Z" fill="#7CA872" fill-opacity="0.55"/>
+
+    <!-- Main geometric star-bloom (8-petal compass blossom) -->
+    <g transform="translate(-4, -14)">
+      <ellipse cx="0" cy="-18" rx="6.5" ry="13.5" fill="#E88464" fill-opacity="0.85"/>
+      <ellipse cx="18" cy="0" rx="13.5" ry="6.5" fill="#E88464" fill-opacity="0.85"/>
+      <ellipse cx="0" cy="18" rx="6.5" ry="13.5" fill="#E88464" fill-opacity="0.85"/>
+      <ellipse cx="-18" cy="0" rx="13.5" ry="6.5" fill="#E88464" fill-opacity="0.85"/>
+      <ellipse cx="0" cy="-16" rx="5.2" ry="11.5" transform="rotate(45)" fill="#F2A87A" fill-opacity="0.72"/>
+      <ellipse cx="0" cy="-16" rx="5.2" ry="11.5" transform="rotate(135)" fill="#F2A87A" fill-opacity="0.72"/>
+      <ellipse cx="0" cy="-16" rx="5.2" ry="11.5" transform="rotate(225)" fill="#F2A87A" fill-opacity="0.72"/>
+      <ellipse cx="0" cy="-16" rx="5.2" ry="11.5" transform="rotate(315)" fill="#F2A87A" fill-opacity="0.72"/>
+      <circle cx="0" cy="0" r="7.5" fill="#F8D29B"/>
+      <circle cx="0" cy="0" r="3.4" fill="#F08A68"/>
+    </g>
+
+    <!-- Secondary smaller companion bloom -->
+    <g transform="translate(-44, 24) scale(0.56)">
+      <ellipse cx="0" cy="-17" rx="6.5" ry="13" fill="#F2A87A" fill-opacity="0.88"/>
+      <ellipse cx="17" cy="0" rx="13" ry="6.5" fill="#F2A87A" fill-opacity="0.88"/>
+      <ellipse cx="0" cy="17" rx="6.5" ry="13" fill="#F2A87A" fill-opacity="0.88"/>
+      <ellipse cx="-17" cy="0" rx="13" ry="6.5" fill="#F2A87A" fill-opacity="0.88"/>
+      <circle cx="0" cy="0" r="7" fill="#F8D29B"/>
+      <circle cx="0" cy="0" r="3" fill="#F08A68"/>
+    </g>
+
+    <!-- Orbiting satellite nodes -->
+    <circle cx="54" cy="-42" r="3.6" fill="#7FA8D4"/>
+    <circle cx="54" cy="-42" r="7.5" fill="#7FA8D4" fill-opacity="0.18"/>
+    <circle cx="-62" cy="-28" r="2.8" fill="#E37B5B"/>
+  </g>
+
+  <!-- RIGHT ORIGINAL ILLUSTRATION: Precision Prism, Harmonic Arcs & Botanical Symmetry -->
+  <g transform="translate(748, 152)">
+    <!-- Soft symmetrical orbital arcs -->
+    <circle cx="0" cy="-14" r="64" fill="none" stroke="#7FA8D4" stroke-width="1.05" stroke-opacity="0.28" stroke-dasharray="3 5"/>
+    <ellipse cx="0" cy="-14" rx="76" ry="26" transform="rotate(22 0 -14)" fill="none" stroke="#E37B5B" stroke-width="1.25" stroke-opacity="0.46"/>
+    <ellipse cx="0" cy="-14" rx="68" ry="22" transform="rotate(-28 0 -14)" fill="none" stroke="#7FA8D4" stroke-width="1.05" stroke-opacity="0.38"/>
+
+    <!-- Botanical stems -->
+    <path d="M 8 86 Q 14 36 4 -14" fill="none" stroke="#7CA872" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M 46 86 Q 52 54 44 24" fill="none" stroke="#7CA872" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M -38 86 Q -42 58 -34 32" fill="none" stroke="#7CA872" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.82"/>
+
+    <!-- Delicate leaves -->
+    <path d="M 11 52 C 28 45 31 32 16 33 C 12 39 11 46 11 52 Z" fill="#7CA872" fill-opacity="0.65"/>
+    <path d="M 8 34 C -10 24 -14 14 1 16 C 6 22 8 28 8 34 Z" fill="#7CA872" fill-opacity="0.58"/>
+    <path d="M 47 64 C 60 59 62 49 50 51 Z" fill="#7CA872" fill-opacity="0.55"/>
+
+    <!-- Symmetrical compass blossom -->
+    <g transform="translate(4, -14)">
+      <ellipse cx="0" cy="-18" rx="6.5" ry="13.5" fill="#E88464" fill-opacity="0.85"/>
+      <ellipse cx="18" cy="0" rx="13.5" ry="6.5" fill="#E88464" fill-opacity="0.85"/>
+      <ellipse cx="0" cy="18" rx="6.5" ry="13.5" fill="#E88464" fill-opacity="0.85"/>
+      <ellipse cx="-18" cy="0" rx="13.5" ry="6.5" fill="#E88464" fill-opacity="0.85"/>
+      <ellipse cx="0" cy="-16" rx="5.2" ry="11.5" transform="rotate(45)" fill="#F2A87A" fill-opacity="0.72"/>
+      <ellipse cx="0" cy="-16" rx="5.2" ry="11.5" transform="rotate(135)" fill="#F2A87A" fill-opacity="0.72"/>
+      <ellipse cx="0" cy="-16" rx="5.2" ry="11.5" transform="rotate(225)" fill="#F2A87A" fill-opacity="0.72"/>
+      <ellipse cx="0" cy="-16" rx="5.2" ry="11.5" transform="rotate(315)" fill="#F2A87A" fill-opacity="0.72"/>
+      <circle cx="0" cy="0" r="7.5" fill="#F8D29B"/>
+      <circle cx="0" cy="0" r="3.4" fill="#F08A68"/>
+    </g>
+
+    <!-- Companion smaller bloom -->
+    <g transform="translate(44, 24) scale(0.56)">
+      <ellipse cx="0" cy="-17" rx="6.5" ry="13" fill="#F2A87A" fill-opacity="0.88"/>
+      <ellipse cx="17" cy="0" rx="13" ry="6.5" fill="#F2A87A" fill-opacity="0.88"/>
+      <ellipse cx="0" cy="17" rx="6.5" ry="13" fill="#F2A87A" fill-opacity="0.88"/>
+      <ellipse cx="-17" cy="0" rx="13" ry="6.5" fill="#F2A87A" fill-opacity="0.88"/>
+      <circle cx="0" cy="0" r="7" fill="#F8D29B"/>
+      <circle cx="0" cy="0" r="3" fill="#F08A68"/>
+    </g>
+
+    <!-- Orbiting satellite nodes -->
+    <circle cx="-54" cy="-42" r="3.6" fill="#7FA8D4"/>
+    <circle cx="-54" cy="-42" r="7.5" fill="#7FA8D4" fill-opacity="0.18"/>
+    <circle cx="62" cy="-28" r="2.8" fill="#E37B5B"/>
+  </g>
+
+  <!-- Gentle floating petals / motes in open space -->
+  <g opacity="0.75">
+    <ellipse cx="322" cy="96" rx="4.2" ry="1.8" transform="rotate(-24 322 96)" fill="#F2A87A"/>
+    <ellipse cx="584" cy="166" rx="3.8" ry="1.6" transform="rotate(28 584 166)" fill="#F2A87A"/>
+    <circle cx="338" cy="178" r="2.0" fill="#7FA8D4" fill-opacity="0.6"/>
+    <circle cx="572" cy="92" r="1.8" fill="#7CA872" fill-opacity="0.65"/>
+  </g>
+
+  <!-- CENTER TYPOGRAPHY (airy, quiet, unmistakable) -->
+  <g text-anchor="middle">
+    <text x="450" y="132" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="44" font-weight="700" letter-spacing="1.2" fill="#F08A68">wcx1208</text>
+    <text x="450" y="162" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="14.5" font-style="italic" letter-spacing="0.4" fill="#9BA5B4">Quiet offline tools, rigorous systems &amp; code-driven worlds.</text>
+    <line x1="418" y1="178" x2="482" y2="178" stroke="#E37B5B" stroke-width="1.3" stroke-opacity="0.55" stroke-linecap="round"/>
+    <text x="450" y="198" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12.5" letter-spacing="1.4" fill="#7D8590">离线工具 · 学术工程 · 科学可视化</text>
+  </g>
+</svg>
