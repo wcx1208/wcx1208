@@ -40,39 +40,39 @@
 <a href="https://github.com/wcx1208/antigravity-gpt-kit">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/antigravity-gpt-kit-night.svg" />
-    <img src="./assets/cards/antigravity-gpt-kit-day.svg" width="430" alt="antigravity-gpt-kit" />
+    <img src="./assets/cards/antigravity-gpt-kit-day.svg" width="49%" alt="antigravity-gpt-kit" />
   </picture>
 </a>
 <a href="https://github.com/wcx1208/academic-writing-kit">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/academic-writing-kit-night.svg" />
-    <img src="./assets/cards/academic-writing-kit-day.svg" width="430" alt="academic-writing-kit" />
+    <img src="./assets/cards/academic-writing-kit-day.svg" width="49%" alt="academic-writing-kit" />
   </picture>
 </a>
 <br/>
 <a href="https://github.com/wcx1208/cet6-words">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cet6-words-night.svg" />
-    <img src="./assets/cards/cet6-words-day.svg" width="430" alt="cet6-words" />
+    <img src="./assets/cards/cet6-words-day.svg" width="49%" alt="cet6-words" />
   </picture>
 </a>
 <a href="https://github.com/wcx1208/small-achievement">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/small-achievement-night.svg" />
-    <img src="./assets/cards/small-achievement-day.svg" width="430" alt="small-achievement" />
+    <img src="./assets/cards/small-achievement-day.svg" width="49%" alt="small-achievement" />
   </picture>
 </a>
 <br/>
 <a href="https://github.com/wcx1208/stardust-ruler-beidou-doppler">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stardust-ruler-beidou-doppler-night.svg" />
-    <img src="./assets/cards/stardust-ruler-beidou-doppler-day.svg" width="430" alt="stardust-ruler-beidou-doppler" />
+    <img src="./assets/cards/stardust-ruler-beidou-doppler-day.svg" width="49%" alt="stardust-ruler-beidou-doppler" />
   </picture>
 </a>
 <a href="https://github.com/wcx1208/pelican-test">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/pelican-test-night.svg" />
-    <img src="./assets/cards/pelican-test-day.svg" width="430" alt="pelican-test" />
+    <img src="./assets/cards/pelican-test-day.svg" width="49%" alt="pelican-test" />
   </picture>
 </a>
 
