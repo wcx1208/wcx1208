@@ -1,0 +1,67 @@
+# Copy this file to .github/workflows/profile-refresh.yml via the GitHub Web UI
+# (or with a token that has the `workflow` scope) to activate daily automatic refreshes.
+
+name: Refresh Profile Visuals
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  generate-snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate day and night contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23E07A52&color_dots=%23F4EFEA,%23F5C9B6,%23ED9F82,%23E07A52,%23B94E2E
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23F28B66&color_dots=%23161B22,%234A2A22,%237D3F2E,%23B9563B,%23F28B66
+
+      - name: Publish snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          commit_message: "chore: update contribution snake"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  update-streak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update day and night streak SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: python3 scripts/update_streak.py
+
+      - name: Commit and push updated streak SVGs
+        run: |
+          if git diff --quiet -- assets/streak-day.svg assets/streak-night.svg; then
+            echo "No streak changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/streak-day.svg assets/streak-night.svg
+          git commit -m "chore: update contribution streak [skip ci]"
+          git push origin HEAD:main

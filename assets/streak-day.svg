@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 180" width="495" height="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" role="img" aria-label="GitHub contribution streak statistics">
+  <title>GitHub Contribution Streak</title>
+  <defs>
+    <linearGradient id="ring-grad-day" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D95D39"/>
+      <stop offset="100%" stop-color="#E5A952"/>
+    </linearGradient>
+    <radialGradient id="ring-glow-day" cx="50%" cy="42%" r="34%">
+      <stop offset="0%" stop-color="#D95D39" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFDF9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="493" height="178" rx="14" fill="#FFFDF9" stroke="#EDE4DA" stroke-width="1.2"/>
+  <rect x="2" y="2" width="491" height="176" rx="13" fill="url(#ring-glow-day)"/>
+
+  <!-- Subtle astrolabe corner ticks -->
+  <g stroke="#D6C8B9" stroke-width="1" stroke-linecap="round" stroke-opacity="0.7">
+    <path d="M 14 20 H 22 M 18 16 V 24"/>
+    <path d="M 473 20 H 481 M 477 16 V 24"/>
+    <path d="M 14 160 H 22 M 18 156 V 164"/>
+    <path d="M 473 160 H 481 M 477 156 V 164"/>
+  </g>
+
+  <!-- Column dividers -->
+  <line x1="165" y1="32" x2="165" y2="148" stroke="#EFE5DA" stroke-width="1"/>
+  <line x1="330" y1="32" x2="330" y2="148" stroke="#EFE5DA" stroke-width="1"/>
+
+  <!-- Left: Total Contributions -->
+  <g text-anchor="middle">
+    <text x="83" y="83" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="30" font-weight="700" fill="#1F2328">98</text>
+    <text x="83" y="114" font-size="12.5" font-weight="600" fill="#424A53">Total Contributions</text>
+    <text x="83" y="138" font-size="10.5" fill="#7D8590">Dec 28, 2025 - Dec 30, 2026</text>
+  </g>
+
+  <!-- Center: Current Streak Ring -->
+  <g>
+    <circle cx="247.5" cy="72" r="42.5" fill="none" stroke="#5B889E" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4"/>
+    <circle cx="247.5" cy="72" r="35.0" fill="none" stroke="#F3E8DF" stroke-width="4.6"/>
+    <circle cx="247.5" cy="72" r="35.0" fill="none" stroke="url(#ring-grad-day)" stroke-width="4.6" stroke-linecap="round"
+            stroke-dasharray="94.25 125.66" transform="rotate(-90 247.5 72)"/>
+    <!-- Top 4-petal botanical star-bloom crown -->
+    <g transform="translate(247.5, 30)">
+      <circle cx="0" cy="0" r="10.5" fill="#FFFDF9"/>
+      <ellipse cx="0" cy="-4.6" rx="2.0" ry="3.2" fill="#D95D39"/>
+      <ellipse cx="4.6" cy="0" rx="3.2" ry="2.0" fill="#D95D39"/>
+      <ellipse cx="0" cy="4.6" rx="2.0" ry="3.2" fill="#D95D39"/>
+      <ellipse cx="-4.6" cy="0" rx="3.2" ry="2.0" fill="#D95D39"/>
+      <circle cx="3.2" cy="-3.2" r="1.1" fill="#6B945E"/>
+      <circle cx="-3.2" cy="-3.2" r="1.1" fill="#6B945E"/>
+      <circle cx="0" cy="0" r="2.2" fill="#E5A952"/>
+    </g>
+    <text x="247.5" y="82" text-anchor="middle" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="28" font-weight="700" fill="#D95D39">3</text>
+    <text x="247.5" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#D95D39">Current Streak</text>
+    <text x="247.5" y="155" text-anchor="middle" font-size="10.5" fill="#7D8590">Dec 28 - Dec 30, 2026</text>
+  </g>
+
+  <!-- Right: Longest Streak -->
+  <g text-anchor="middle">
+    <text x="412" y="83" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="30" font-weight="700" fill="#1F2328">4</text>
+    <text x="412" y="114" font-size="12.5" font-weight="600" fill="#424A53">Longest Streak</text>
+    <text x="412" y="138" font-size="10.5" fill="#7D8590">Nov 20 - Nov 23, 2026</text>
+  </g>
+</svg>
