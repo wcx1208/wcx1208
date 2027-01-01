@@ -28,9 +28,9 @@
 
   <!-- Left: Total Contributions -->
   <g text-anchor="middle">
-    <text x="83" y="83" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="30" font-weight="700" fill="#E6EDF3">103</text>
+    <text x="83" y="83" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="30" font-weight="700" fill="#E6EDF3">108</text>
     <text x="83" y="114" font-size="12.5" font-weight="600" fill="#C9D1D9">Total Contributions</text>
-    <text x="83" y="138" font-size="10.5" fill="#8B949E">Dec 28, 2025 - Dec 31, 2026</text>
+    <text x="83" y="138" font-size="10.5" fill="#8B949E">Dec 28, 2025 - Jan 1, 2027</text>
   </g>
 
   <!-- Center: Current Streak Ring -->
@@ -38,7 +38,7 @@
     <circle cx="247.5" cy="72" r="42.5" fill="none" stroke="#7FA8D4" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4"/>
     <circle cx="247.5" cy="72" r="35.0" fill="none" stroke="#273142" stroke-width="4.6"/>
     <circle cx="247.5" cy="72" r="35.0" fill="none" stroke="url(#ring-grad-night)" stroke-width="4.6" stroke-linecap="round"
-            stroke-dasharray="94.25 125.66" transform="rotate(-90 247.5 72)"/>
+            stroke-dasharray="125.66 94.25" transform="rotate(-90 247.5 72)"/>
     <!-- Top 4-petal botanical star-bloom crown -->
     <g transform="translate(247.5, 30)">
       <circle cx="0" cy="0" r="10.5" fill="#161B22"/>
@@ -50,15 +50,15 @@
       <circle cx="-3.2" cy="-3.2" r="1.1" fill="#7CA872"/>
       <circle cx="0" cy="0" r="2.2" fill="#F3C677"/>
     </g>
-    <text x="247.5" y="82" text-anchor="middle" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="28" font-weight="700" fill="#F28B66">3</text>
+    <text x="247.5" y="82" text-anchor="middle" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="28" font-weight="700" fill="#F28B66">4</text>
     <text x="247.5" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#F08A68">Current Streak</text>
-    <text x="247.5" y="155" text-anchor="middle" font-size="10.5" fill="#8B949E">Dec 28 - Dec 30, 2026</text>
+    <text x="247.5" y="155" text-anchor="middle" font-size="10.5" fill="#8B949E">Dec 28 - Dec 31, 2026</text>
   </g>
 
   <!-- Right: Longest Streak -->
   <g text-anchor="middle">
     <text x="412" y="83" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="30" font-weight="700" fill="#E6EDF3">4</text>
     <text x="412" y="114" font-size="12.5" font-weight="600" fill="#C9D1D9">Longest Streak</text>
-    <text x="412" y="138" font-size="10.5" fill="#8B949E">Nov 20 - Nov 23, 2026</text>
+    <text x="412" y="138" font-size="10.5" fill="#8B949E">Dec 28 - Dec 31, 2026</text>
   </g>
 </svg>
